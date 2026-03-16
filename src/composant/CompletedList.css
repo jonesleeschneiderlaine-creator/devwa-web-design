@@ -1,0 +1,31 @@
+.completed-list-container {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.completed-count {
+  background: #4caf50;
+}
+
+.task-item.completed {
+  background: #f1f8e9;
+  opacity: 0.8;
+}
+
+.task-item.completed .task-title {
+  text-decoration: line-through;
+  color: #4caf50;
+}
+
+.completed-badge {
+  display: inline-block;
+  margin-top: 5px;
+  padding: 3px 10px;
+  background: #4caf50;
+  color: white;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}

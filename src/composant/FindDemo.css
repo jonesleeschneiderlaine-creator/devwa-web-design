@@ -1,0 +1,23 @@
+.demo-container {
+  margin-top: 30px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.demo-container h3 {
+  color: #333;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+
+.demo-result {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 3px 10px;
+  background: #667eea;
+  color: white;
+  border-radius: 15px;
+  font-weight: 600;
+}
